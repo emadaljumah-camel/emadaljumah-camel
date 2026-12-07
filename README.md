@@ -1,5 +1,4 @@
 ![Technology, AI, Photography and Global Exploration](banner.png)
-
 # Emad Al-Jumah
 
 Independent AI Practitioner | Former Senior IT Manager |
