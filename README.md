@@ -28,7 +28,7 @@ reliability, technological independence and cost-effectiveness.
 ## Beyond Technology
 
 International traveler, visual storyteller and stock
-photographer with more than 30,000 photographs
+photographer with more than 50,000 photographs
 contributed to Getty Images.
 
 [LinkedIn](https://www.linkedin.com/in/emadaljumah/)
