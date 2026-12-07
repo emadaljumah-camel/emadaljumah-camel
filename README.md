@@ -1,16 +1,37 @@
-## Hi there 👋
+# Emad Al-Jumah
 
-<!--
-**emadaljumah-camel/emadaljumah-camel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent AI Practitioner | Former Senior IT Manager |
+Travel & Stock Photographer
 
-Here are some ideas to get you started:
+After more than three decades in enterprise IT, I retired
+from corporate employment in 2023 — but not from technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I now explore artificial intelligence through independent
+development, practical experimentation and continuous learning.
+
+## Areas of Interest
+
+- Applied AI and agentic systems
+- Local AI models and infrastructure
+- Intelligent applications and workflow automation
+- AI-assisted software engineering
+- Multimodal AI and computer vision
+- AI performance and economics
+- AI's impact on society
+
+## Development Philosophy
+
+Practical implementation, local-first AI, privacy,
+reliability, technological independence and cost-effectiveness.
+
+## Beyond Technology
+
+International traveler, visual storyteller and stock
+photographer with more than 30,000 photographs
+contributed to Getty Images.
+
+[LinkedIn](https://www.linkedin.com/in/emadaljumah/)
+
+---
+
+*Driven by curiosity, creativity and the desire to understand.*
